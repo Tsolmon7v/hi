@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <h1>Гараас k бүхэл тоо өгөгдсөн бол 4-ийн цифр хэдэн ширхэг байгаа тоол.</h1>
+<style>
+    body{
+        background-color: rgb(161, 74, 150);
+    }
+    .sec1{
+        display: flex;
+    }
+     a{
+  text-decoration: none;
+  padding: 20px;
+        }
+</style>
+    </head>
+    <body>
+        <input type="number" id="too1"/>
+        <button onclick="a()">check</button>
+        <p id="result"></p>
+         <div class="sec1">
+  <a href="index.html">biy daalt1</a>
+  <a href="bie daalt.html">biy daalt2</a>
+  <a href="bie daalt2.html">biy daalt3</a>
+       </div>
+        <script>
+            function a(){
+                var k,n,c=0;
+                k=document.getElementById("too1").value;
+                k=parseInt(k);
+                while(k>0){
+                     n=k%10
+                    if(n==4){
+                    c=c+1;
+                    }
+                    k=(k-n)/10
+                }
+                document.getElementById("result").innerHTML=c;
+            }
+    
+        </script>
+    </body>
+</html>

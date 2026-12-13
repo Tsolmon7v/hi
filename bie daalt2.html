@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <h1>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</h1>
+<style>
+    body{
+        background-color: aqua;
+    }
+    .sec1{
+         display: flex;
+    }
+    a{
+  text-decoration: none;
+  padding: 20px;
+        }
+</style>
+    </head>
+    <body>
+   <input  type="number" id="too1"/>
+   <button onclick="a()">check</button>
+   <p id="result"></p>
+     <div class="sec1">
+  <a href="index.html">biy daalt1</a>
+  <a href="bie daalt.html">biy daalt2</a>
+  <a href="bie daalt2.html">biy daalt3</a>
+       </div>
+   <script>
+     function a(){
+        var b,i=1,s=0;
+        b=Number(document.getElementById("too1").value);
+            while(i<=b){
+                s=s+i;
+                i++;
+            }
+            document.getElementById("result").innerHTML=s;
+        }
+   </script>
+    </body>
+</html>
